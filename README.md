@@ -1,5 +1,9 @@
 # Web Speed Hackathon 2025 AREMA
 
+> [!Note]
+>
+> [`rematch` ブランチの `scraps/` ディレクトリ](https://github.com/TwoSquirrels/web-speed-hackathon-2025/tree/rematch/scraps) に、WSH 2026 に向けた対策の痕跡があります。
+
 ## 概要
 
 **"Web Speed Hackathon 2025" は、非常に重たい Web アプリをチューニングして、いかに高速にするかを競う競技です。**
